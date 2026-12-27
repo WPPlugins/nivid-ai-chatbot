@@ -1,0 +1,26 @@
+.sa-root{--sa-accent:#FF9F1C;--sa-ink:#2B1A3F;position:fixed;bottom:20px;z-index:99999;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1d2327}
+.sa-right{right:20px}.sa-left{left:20px}
+.sa-launcher{width:58px;height:58px;border-radius:50%;border:0;background:var(--sa-accent);color:var(--sa-ink);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center}
+.sa-launcher:focus-visible,.sa-send:focus-visible,.sa-close:focus-visible{outline:3px solid #2271b1;outline-offset:2px}
+.sa-panel{position:absolute;bottom:72px;width:340px;max-width:calc(100vw - 40px);height:460px;max-height:calc(100vh - 120px);background:#fff;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden}
+.sa-right .sa-panel{right:0}.sa-left .sa-panel{left:0}
+.sa-panel[hidden]{display:none}
+.sa-head{background:var(--sa-accent);color:var(--sa-ink);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.sa-close{background:none;border:0;color:inherit;font-size:22px;line-height:1;cursor:pointer}
+.sa-log{flex:1;overflow-y:auto;padding:12px;background:#f6f7f7}
+.sa-msg{max-width:85%;margin:0 0 10px;padding:8px 11px;border-radius:12px;white-space:pre-wrap;word-wrap:break-word}
+.sa-bot{background:#fff;border:1px solid #e0e0e0}
+.sa-user{background:var(--sa-accent);color:var(--sa-ink);margin-left:auto}
+.sa-wait{opacity:.6}
+.sa-sources{margin-top:6px;font-size:12px;color:#50575e}
+.sa-sources a{color:inherit;text-decoration:underline}
+.sa-wa{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:8px;background:#128C4A;color:#fff!important;text-decoration:none;font-weight:600;font-size:13px}
+.sa-wa-footer{display:block;margin:0;border-radius:0;text-align:center;padding:9px}
+.sa-form{display:flex;border-top:1px solid #e0e0e0}
+.sa-input{flex:1;border:0;padding:12px;font:inherit;min-width:0}
+.sa-input:focus{outline:none}
+.sa-send{border:0;background:var(--sa-accent);color:var(--sa-ink);padding:0 16px;font-weight:600;cursor:pointer}
+.sa-send:disabled{opacity:.6;cursor:default}
+.sa-credit{font-size:11px;text-align:center;color:#8c8f94;padding:4px}
+@media (prefers-reduced-motion:no-preference){.sa-panel{animation:sa-in .15s ease-out}@keyframes sa-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+@media (max-width:600px){.sa-root.sa-hide-mobile{display:none}}
